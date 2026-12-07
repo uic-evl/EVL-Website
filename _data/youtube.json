@@ -1,11 +1,11 @@
 {
-  "collected": "2026-11-30",
+  "collected": "2026-12-07",
   "channel": {
     "id": "UC3GTGwIcQfqqMS-Wt9uMwyQ",
     "url": "https://www.youtube.com/channel/UC3GTGwIcQfqqMS-Wt9uMwyQ"
   },
   "count": 252,
-  "views": 2925755,
+  "views": 2926078,
   "videos": [
     {
       "id": "O02Jhdhas6k",
@@ -19,7 +19,7 @@
       "title": "EVL Spring 2026, Education and Research",
       "published": "2026-10-26",
       "seconds": 173,
-      "views": 56
+      "views": 58
     },
     {
       "id": "P3Hbw1Tn_dI",
@@ -40,7 +40,7 @@
       "title": "VIGMA: An Open-Access Visual Gait and Motion AnalyticsComputational Framework",
       "published": "2025-05-02",
       "seconds": 381,
-      "views": 79
+      "views": 80
     },
     {
       "id": "3jM1mjGqZ0Q",
@@ -54,7 +54,7 @@
       "title": "UIC s First Creative Coding Community Workshop a Tremendous Success!",
       "published": "2024-08-20",
       "seconds": 181,
-      "views": 64
+      "views": 65
     },
     {
       "id": "52va107v-3s",
@@ -75,7 +75,7 @@
       "title": "EVL CAVE2 Hybrid Reality Environment",
       "published": "2023-05-18",
       "seconds": 181,
-      "views": 433
+      "views": 435
     },
     {
       "id": "-n20NP-x4cA",
@@ -89,28 +89,28 @@
       "title": "UIC CS Doctoral Webinar Nov 2022",
       "published": "2022-11-02",
       "seconds": 5377,
-      "views": 3054
+      "views": 3057
     },
     {
       "id": "mFllS2wQW8I",
       "title": "Visual Analytics and Detection of Contrails in Aircraft Engine Simulations",
       "published": "2022-11-02",
       "seconds": 481,
-      "views": 289
+      "views": 290
     },
     {
       "id": "9ttKeNJH8aM",
       "title": "Supercomputing 1995 (SC 95) I-WAY",
       "published": "2022-01-11",
       "seconds": 503,
-      "views": 421
+      "views": 422
     },
     {
       "id": "2fsaIT-HUdc",
       "title": "SIGGRAPH 92 SHOWCASE",
       "published": "2022-01-11",
       "seconds": 390,
-      "views": 445
+      "views": 448
     },
     {
       "id": "mYEysIVb9Vc",
@@ -411,7 +411,7 @@
       "title": "Study of 4D Julia Sets: Iterations of Z = Z2 +K in the Quaternions",
       "published": "2019-09-04",
       "seconds": 211,
-      "views": 1296
+      "views": 1297
     },
     {
       "id": "FSjuhr7diTQ",
@@ -551,7 +551,7 @@
       "title": "Introducing SAGE 2 Scalable Amplified Group Environment",
       "published": "2015-06-05",
       "seconds": 2741,
-      "views": 1520
+      "views": 1521
     },
     {
       "id": "DCpO0z4Qbzk",
@@ -600,7 +600,7 @@
       "title": "BactoGeNIE: Scalable Genome Visualization For Large, High Resolution Environments",
       "published": "2013-11-12",
       "seconds": 140,
-      "views": 1901
+      "views": 1902
     },
     {
       "id": "rMRa92weadU",
@@ -621,7 +621,7 @@
       "title": "Immersive Visualization of Whole-Brain Tractography in CAVE2™",
       "published": "2013-06-05",
       "seconds": 185,
-      "views": 2901
+      "views": 2902
     },
     {
       "id": "I35aXrys9U4",
@@ -635,14 +635,14 @@
       "title": "Dan Sandin | Spiral5PTL | Processing Chicago 02/04/13",
       "published": "2013-02-09",
       "seconds": 2212,
-      "views": 579
+      "views": 580
     },
     {
       "id": "OQzaMbq71pM",
       "title": "The Interactive Image",
       "published": "2013-01-30",
       "seconds": 918,
-      "views": 614
+      "views": 615
     },
     {
       "id": "Jt1E5hykHdc",
@@ -663,14 +663,14 @@
       "title": "CAVE2 (TM) Hybrid Reality Environment - Trailer 2",
       "published": "2012-12-04",
       "seconds": 63,
-      "views": 6450
+      "views": 6452
     },
     {
       "id": "d5XDbzy7vuE",
       "title": "CAVE2 (TM) Hybrid Reality Environment - Trailer 1",
       "published": "2012-08-04",
       "seconds": 71,
-      "views": 62409
+      "views": 62413
     },
     {
       "id": "2X8pCA1xl_Y",
@@ -712,14 +712,14 @@
       "title": "Fleet Commander",
       "published": "2011-07-11",
       "seconds": 56,
-      "views": 794665
+      "views": 794667
     },
     {
       "id": "4VdBnH9_47E",
       "title": "Introduction to the Electronic Visualization Laboratory @ UIC",
       "published": "2011-05-25",
       "seconds": 276,
-      "views": 36747
+      "views": 36748
     },
     {
       "id": "oFQeszkCaPU",
@@ -754,7 +754,7 @@
       "title": "20 Foot Virtual Canvas",
       "published": "2010-11-29",
       "seconds": 167,
-      "views": 11157
+      "views": 11158
     },
     {
       "id": "6glTIzV8HbE",
@@ -768,7 +768,7 @@
       "title": "Homage to Discs of Tron",
       "published": "2010-10-12",
       "seconds": 69,
-      "views": 17666
+      "views": 17668
     },
     {
       "id": "Jk5SvqJIVQQ",
@@ -831,7 +831,7 @@
       "title": "Direct Wall Interaction in SAGE",
       "published": "2009-12-17",
       "seconds": 192,
-      "views": 3506
+      "views": 3508
     },
     {
       "id": "aQGxZy5w5WU",
@@ -845,7 +845,7 @@
       "title": "Planetary-scale Terrain Composition",
       "published": "2009-02-27",
       "seconds": 89,
-      "views": 8420
+      "views": 8421
     },
     {
       "id": "CbgIPitfvsQ",
@@ -922,21 +922,21 @@
       "title": "SIGGRAPH Showcase 1992 and CAVE® Documentation - Part 1",
       "published": "2008-01-08",
       "seconds": 473,
-      "views": 2397
+      "views": 2399
     },
     {
       "id": "EQdyb17TIuA",
       "title": "Rave Culture - Part 2",
       "published": "2008-01-08",
       "seconds": 289,
-      "views": 31643
+      "views": 31644
     },
     {
       "id": "fS1TeQ64fsA",
       "title": "Rave Culture - Part 1",
       "published": "2008-01-08",
       "seconds": 395,
-      "views": 89600
+      "views": 89606
     },
     {
       "id": "5XRuTmRstIg",
@@ -950,7 +950,7 @@
       "title": "Virtual Reality (demo) - Part 1",
       "published": "2008-01-08",
       "seconds": 344,
-      "views": 21108
+      "views": 21111
     },
     {
       "id": "eTaV5PKgzw0",
@@ -964,7 +964,7 @@
       "title": "Flying thru Hipparcos Tycho Catalog - Astronomy",
       "published": "2008-01-04",
       "seconds": 73,
-      "views": 4940
+      "views": 4941
     },
     {
       "id": "pPlkdRK8haU",
@@ -978,7 +978,7 @@
       "title": "Wandawega Waters",
       "published": "2007-12-29",
       "seconds": 65,
-      "views": 5832
+      "views": 5835
     },
     {
       "id": "xiPPVvtX91o",
@@ -999,14 +999,14 @@
       "title": "Windowscapes",
       "published": "2007-12-28",
       "seconds": 169,
-      "views": 1773
+      "views": 1774
     },
     {
       "id": "UcU1LyGdg3k",
       "title": "Warpitout",
       "published": "2007-12-28",
       "seconds": 59,
-      "views": 5543
+      "views": 5547
     },
     {
       "id": "Pcrk-Toem9Q",
@@ -1027,7 +1027,7 @@
       "title": "unNatural Phenomena",
       "published": "2007-12-28",
       "seconds": 107,
-      "views": 25063
+      "views": 25115
     },
     {
       "id": "QYjiEUk2WAw",
@@ -1055,7 +1055,7 @@
       "title": "The Round Earth Project - Part 1",
       "published": "2007-12-28",
       "seconds": 94,
-      "views": 965
+      "views": 966
     },
     {
       "id": "CoouzpZ725U",
@@ -1069,7 +1069,7 @@
       "title": "The Optiverse",
       "published": "2007-12-28",
       "seconds": 524,
-      "views": 27029
+      "views": 27036
     },
     {
       "id": "x8QQGfwh8DA",
@@ -1125,14 +1125,14 @@
       "title": "SIGGRAPH Showcase 1992",
       "published": "2007-12-27",
       "seconds": 507,
-      "views": 878
+      "views": 881
     },
     {
       "id": "ztcDsP5gn8w",
       "title": "Sierpinski Blows His Gasket",
       "published": "2007-12-27",
       "seconds": 138,
-      "views": 8263
+      "views": 8276
     },
     {
       "id": "qSEO-NDnCWk",
@@ -1160,7 +1160,7 @@
       "title": "Real Time Design, Inc. Zgrass Demo",
       "published": "2007-12-26",
       "seconds": 66,
-      "views": 2270
+      "views": 2272
     },
     {
       "id": "-RkVlxjt1IM",
@@ -1174,7 +1174,7 @@
       "title": "Ray Tracing Iteratively Defined Objects",
       "published": "2007-12-26",
       "seconds": 300,
-      "views": 7070
+      "views": 7071
     },
     {
       "id": "ZIf23WpOdg4",
@@ -1195,7 +1195,7 @@
       "title": "Purkinje Cell Model",
       "published": "2007-12-25",
       "seconds": 631,
-      "views": 14366
+      "views": 14373
     },
     {
       "id": "n6jRx-sCUwQ",
@@ -1209,28 +1209,28 @@
       "title": "PerioSim: Haptics-Based Periodontal Simulator",
       "published": "2007-12-25",
       "seconds": 135,
-      "views": 15130
+      "views": 15131
     },
     {
       "id": "WlvADQNFaQQ",
       "title": "Paint Piece",
       "published": "2007-12-25",
       "seconds": 65,
-      "views": 388
+      "views": 389
     },
     {
       "id": "hxqqhqizJjU",
       "title": "P.I. Piece",
       "published": "2007-12-25",
       "seconds": 71,
-      "views": 719
+      "views": 721
     },
     {
       "id": "4qHgvUCNRBI",
       "title": "Nancy Drew Patch",
       "published": "2007-12-21",
       "seconds": 61,
-      "views": 1444
+      "views": 1445
     },
     {
       "id": "SXwLcNxnshA",
@@ -1300,7 +1300,7 @@
       "title": "Interactive Visualization of Quaternion Julia Sets",
       "published": "2007-12-19",
       "seconds": 461,
-      "views": 19091
+      "views": 19094
     },
     {
       "id": "0eHlpKo5BCs",
@@ -1342,7 +1342,7 @@
       "title": "GM Tape",
       "published": "2007-12-19",
       "seconds": 65,
-      "views": 4630
+      "views": 4632
     },
     {
       "id": "Ve_WTV23RWM",
@@ -1405,7 +1405,7 @@
       "title": "Electronic Masks",
       "published": "2007-12-18",
       "seconds": 60,
-      "views": 8220
+      "views": 8223
     },
     {
       "id": "pZJe1adHY5o",
@@ -1426,14 +1426,14 @@
       "title": "Dynamics in the Quaternions",
       "published": "2007-12-18",
       "seconds": 257,
-      "views": 72323
+      "views": 72329
     },
     {
       "id": "Vw2ebTkROBs",
       "title": "Eat Meat",
       "published": "2007-12-18",
       "seconds": 42,
-      "views": 2920
+      "views": 2923
     },
     {
       "id": "nnNK1IUdD6c",
@@ -1447,7 +1447,7 @@
       "title": "Dream Grrrls",
       "published": "2007-12-18",
       "seconds": 265,
-      "views": 2358
+      "views": 2359
     },
     {
       "id": "IYF9Dt7Nnnk",
@@ -1489,7 +1489,7 @@
       "title": "Chicago Messenger",
       "published": "2007-12-18",
       "seconds": 175,
-      "views": 12459
+      "views": 12465
     },
     {
       "id": "CaTfV5E8bFw",
@@ -1510,14 +1510,14 @@
       "title": "CAVE® - A Virtual Reality Theater - 1993",
       "published": "2007-12-18",
       "seconds": 258,
-      "views": 52235
+      "views": 52255
     },
     {
       "id": "aKL0urEdtPU",
       "title": "CAVE® - A Virtual Reality Theater - 1992",
       "published": "2007-12-18",
       "seconds": 465,
-      "views": 12668
+      "views": 12680
     },
     {
       "id": "xo7i9Isd_Qk",
@@ -1538,7 +1538,7 @@
       "title": "Colorful Colorado",
       "published": "2007-12-17",
       "seconds": 60,
-      "views": 58607
+      "views": 58629
     },
     {
       "id": "fhpIi9JMhnw",
@@ -1559,7 +1559,7 @@
       "title": "Calculated Movements",
       "published": "2007-12-17",
       "seconds": 71,
-      "views": 61910
+      "views": 61924
     },
     {
       "id": "MxrUd4N5F0w",
@@ -1587,7 +1587,7 @@
       "title": "Air on the Dirac Strings",
       "published": "2007-12-13",
       "seconds": 141,
-      "views": 60379
+      "views": 60402
     },
     {
       "id": "9hY7QbSOYVA",
@@ -1615,21 +1615,21 @@
       "title": "A New Approach to NMR-Based Protein Structure",
       "published": "2007-12-13",
       "seconds": 328,
-      "views": 11948
+      "views": 11950
     },
     {
       "id": "jsb6iqbNC8s",
       "title": "A Fractal Model of Human Bronchi",
       "published": "2007-12-13",
       "seconds": 140,
-      "views": 9815
+      "views": 9817
     },
     {
       "id": "8qh6jRzjmcY",
       "title": "5 Minute Romp thru the IP",
       "published": "2007-12-13",
       "seconds": 233,
-      "views": 31311
+      "views": 31322
     },
     {
       "id": "azfKAZf-f6E",
@@ -1650,7 +1650,7 @@
       "title": "Birth of the CAVE®",
       "published": "2007-11-20",
       "seconds": 243,
-      "views": 5088
+      "views": 5089
     },
     {
       "id": "ihGXa21qLms",
@@ -1664,7 +1664,7 @@
       "title": "Round Earth Project - Part 2",
       "published": "2007-11-20",
       "seconds": 251,
-      "views": 991
+      "views": 992
     },
     {
       "id": "u1hJN8UFTkM",
@@ -1678,7 +1678,7 @@
       "title": "Making of the Computer Graphics for Star Wars (Episode IV)",
       "published": "2007-11-20",
       "seconds": 618,
-      "views": 542369
+      "views": 542409
     },
     {
       "id": "viA1EOGLrN0",
@@ -1720,7 +1720,7 @@
       "title": "PARIS : Personal Augmented Reality Immersive System",
       "published": "2007-11-11",
       "seconds": 231,
-      "views": 3379
+      "views": 3380
     },
     {
       "id": "bcN8RMezku0",
@@ -1748,7 +1748,7 @@
       "title": "Virtual Pelvic Floor",
       "published": "2007-11-11",
       "seconds": 193,
-      "views": 123336
+      "views": 123339
     },
     {
       "id": "C99OMik3PHA",
