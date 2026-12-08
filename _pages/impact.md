@@ -9,6 +9,7 @@ _styles: >
   .evl-impact { font-variant-numeric: tabular-nums; }
   .evl-impact td, .evl-impact thead th { text-align: right; white-space: nowrap; }
   .evl-impact thead th:first-child, .evl-impact tbody th { text-align: left; }
+  .evl-impact thead th { vertical-align: bottom; }
   .evl-impact thead small { display: block; font-weight: normal; color: var(--global-text-color-light); }
   .evl-impact .evl-impact-group th { padding-top: 1rem; font-weight: 600; color: var(--global-theme-color); }
   .evl-impact tbody th[scope="row"] { padding-left: 1.5rem; }
@@ -30,7 +31,7 @@ _styles: >
 <tr>
 <th scope="col">Metric</th>
 {%- for y in impact.years %}
-<th scope="col">{{ y.label }}{% if y.current %}<small>so far</small>{% endif %}</th>
+<th scope="col">{% if y.current %}<small>so far</small>{% endif %}{{ y.label }}</th>
 {%- endfor %}
 </tr>
 </thead>
