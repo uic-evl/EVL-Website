@@ -57,7 +57,7 @@ module EvlImpact
 
   # Fixed width for the table, so every funding cell lines up: 2797868 -> "$2.798M"
   def self.millions(value)
-    format("$%.3fM", value.to_f / 1_000_000)
+    format("$%.2fM", value.to_f / 1_000_000)
   end
 
   def self.long_date(date)
