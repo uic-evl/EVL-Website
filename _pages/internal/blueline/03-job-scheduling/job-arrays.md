@@ -32,4 +32,6 @@ Submit:
 sbatch array.sh
 ```
 
-`%A` substitutes the array's primary job ID; `%a` substitutes the array task ID. Concurrent array limits and array-specific site policies remain **TBD**.
+`%A` substitutes the array's primary job ID; `%a` substitutes the array task ID.
+
+For large arrays, you can cap how many tasks run at once with `%`. For example, `--array=1-100%10` runs at most 10 tasks at a time, leaving room for other users. Site-wide limits on array size or concurrency are **TBD**.

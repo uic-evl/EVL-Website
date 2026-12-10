@@ -23,4 +23,4 @@ hostname
 date
 ```
 
-Submit using `sbatch single.sh`; check with `squeue -u "$USER"`. This example requires no extra software.
+Submit using `sbatch single.sh`; check with `squeue -u "$USER"`. This example requires no extra software. For a step-by-step walkthrough of the same job, see [Your First Slurm Job]({{ "/internal/blueline/01-getting-started/first-job/" | relative_url }}).

@@ -22,24 +22,24 @@ The hardware inventory reports a **maximum memory capacity of 3,072 GB per node*
 
 ## What Slurm reports
 
-The provided node configuration is:
+Slurm's node definition:
 
 ```text
-NodeName=blueline-compute-[01-16] CPUs=48 Sockets=2 CoresPerSocket=12 ThreadsPerCore=2 RealMemory=125000 State=UNKNOWN
+NodeName=blueline-compute-[01-16] CPUs=48 Sockets=2 CoresPerSocket=12 ThreadsPerCore=2 RealMemory=125000
 ```
 
-`CPUs=48` means Slurm sees **48 logical CPUs** per node; because hyperthreading is enabled, these are not 48 independent physical cores. `RealMemory=125000` is the configured memory value in Slurm (MB), and may be smaller than installed memory.
+`CPUs=48` means Slurm sees **48 logical CPUs** per node; because hyperthreading is enabled, these are not 48 independent physical cores. `RealMemory=125000` means 125,000 MB per node is available to jobs, slightly less than the 128 GB installed. By default a job gets 2,600 MB per allocated CPU; see [Slurm Partitions]({{ "/internal/blueline/02-cluster-resources/partitions/" | relative_url }}#memory).
 
-`State=UNKNOWN` was present in the supplied configuration string. It does **not** establish the current live node state; check `sinfo -N` or `scontrol show node` for the latest state.
+For the current state of each node (idle, allocated, down), use `sinfo -N` or `scontrol show node`.
 
 ## Network
 
-The cluster currently uses a **1 Gb network**. A higher-speed network is planned, but deployment timing and final specifications are **TBD**. Multi-node communication-intensive jobs may be particularly sensitive to available network bandwidth.
+The cluster uses a **10 Gbps network**. Communication-heavy multi-node jobs are sensitive to network bandwidth, so benchmark how your job scales before requesting many nodes.
 
 ## Inspect available nodes
 
 ```bash
-sinfo -N -p compute
+sinfo -N
 scontrol show nodes
 ```
 

@@ -10,4 +10,6 @@ nav: false
 srun --partition=compute --nodes=1 --ntasks=1 --cpus-per-task=1 --time=00:30:00 --pty bash
 ```
 
-Use `hostname` to identify the allocated compute host, run your short interactive test, then `exit` to release the shell. Interactive launch behavior is pending verification.
+Use `hostname` to identify the allocated compute host, run your short interactive test, then `exit` to release the shell.
+
+For the `salloc` alternative and the limits that apply, see [Interactive Jobs]({{ "/internal/blueline/03-job-scheduling/interactive-jobs/" | relative_url }}).

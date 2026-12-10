@@ -12,9 +12,11 @@ MPICH version **5.0.2** is available through Lmod:
 module load mpich/5.0.2
 module list
 command -v mpicc
-command -v mpiexec
+command -v mpirun
 ```
 
-MPI compiler wrappers and executable paths should be verified on Blueline. In particular, **MPICH's multi-node launch integration with Slurm has not yet been tested and documented**. The example in [MPI jobs]({{ "/internal/blueline/06-examples/mpi-job/" | relative_url }}) is a starting template, not a verified production recipe.
+MPICH is **not** loaded automatically: load it before compiling, and again inside every job script that runs an MPI program. Compile with the `mpicc` wrapper.
+
+Multi-node MPI jobs run in the `multi` partition (2–12 nodes) or `full` (13–16 nodes). Inside an `sbatch` script, launch the program with either `srun ./program` or `mpirun ./program`; both use the nodes Slurm allocated. See the [multi-node MPI example]({{ "/internal/blueline/06-examples/mpi-job/" | relative_url }}).
 
 Other compiler module versions and supported toolchains are **TBD**.

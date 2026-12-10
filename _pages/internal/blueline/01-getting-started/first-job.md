@@ -38,7 +38,9 @@ printf 'Host: %s\n' "$(hostname)"
 printf 'Date: %s\n' "$(date)"
 ```
 
-The `--time` line sets a maximum duration for **this job**, even though an administrative time limit has not been configured.
+The `--time` line sets a maximum duration for **this job**. It must not exceed the partition's limit: up to 2 days in the default `compute` partition.
+
+The job gets 2,600 MB of memory per allocated CPU by default, which is plenty for this example. See [Submitting Batch Jobs]({{ "/internal/blueline/03-job-scheduling/submitting-jobs/" | relative_url }}#memory) to request more.
 
 ## 3. Submit it
 
