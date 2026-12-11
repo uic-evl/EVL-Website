@@ -1,7 +1,7 @@
 ---
 layout: page
 title: VIVES
-description: Visualizing Infrastructure for Vigorous Environmental Science in Chicago Public Schools
+description: Visualizing Infrastructures for Vigorous Environmental Science in Chicago Public Schools
 img: assets/img/vives/spencer-foundation.png
 importance: 1
 category: research
@@ -15,7 +15,7 @@ tags: [education, environmental science, visualization, urban]
   </div>
 </div>
 
-**VIVES**, *Visualizing Infrastructure for Vigorous Environmental Science in Chicago Public Schools*, is a collaborative research initiative between UIC, Chicago Public Schools (CPS) classrooms and community partners, supported by the Spencer Foundation from 2026 to 2029.
+**VIVES**, *Visualizing Infrastructures for Vigorous Environmental Science in Chicago Public Schools*, is a collaborative research initiative between UIC, Chicago Public Schools (CPS) classrooms and community partners, supported by the Spencer Foundation from 2026 to 2029.
 
 CPS's STEM mandate sidelined environmental science; VIVES weaves it back in. The initiative brings Youth Participatory Science into the classroom and uses data visualization to connect students with grassroots environmental-justice work in their own communities. Grounded in the Next Generation Science Standards and adaptable to any classroom, it unites teachers, students and administrators around learning that builds STEM skills and social-justice awareness together, and prepares students for college STEM pathways through hands-on environmental science, civic learning and data visualization.
 
