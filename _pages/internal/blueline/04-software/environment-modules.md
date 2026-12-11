@@ -19,6 +19,6 @@ module list
 module unload mpich/5.0.2
 ```
 
-The confirmed module tree includes `/soft/modulefiles`, and `mpich/5.0.2` is available. The module was shown with `(L)` in the supplied output, meaning it was loaded in that shell session; this alone does not prove that MPICH loads automatically for every user.
+Modules live under `/soft/modulefiles`. In `module avail` and `module list` output, `(L)` marks a module that is loaded in your current shell. MPICH is **not** loaded automatically: run `module load mpich/5.0.2` in your session, and inside every job script that needs it.
 
-Only MPICH is confirmed as a published application module at present. Other modules may be installed upon request. Check `module avail` for the currently available list.
+MPICH is currently the only application module. Other modules may be installed upon request. Check `module avail` for the currently available list.

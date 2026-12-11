@@ -8,7 +8,7 @@ nav: false
 
 Blueline is a CPU-only high-performance computing (HPC) cluster operated as an Electronic Visualization Laboratory (EVL) project at the University of Illinois Chicago (UIC). This guide is intended for new and experienced users.
 
-> **Testing-phase notice:** Blueline is newly deployed and still being tested. Errors, interruptions, and changes are expected. Report problems in **Spear cluster Slack**. **The NFS home storage is not backed up**: keep independent copies of important files outside Blueline. The cluster currently uses a **1 Gb network**; a higher-speed network upgrade is planned but has no confirmed deployment date.
+> **Testing-phase notice:** Blueline is newly deployed and still being tested. Errors, interruptions, and changes are expected. Report problems in **Spear cluster Slack**. **The NFS home storage is not backed up**: keep independent copies of important files outside Blueline. Blueline uses a **10 Gbps network**.
 
 ## At a glance
 
@@ -19,18 +19,19 @@ Blueline is a CPU-only high-performance computing (HPC) cluster operated as an E
 | Authentication | UIC NetID and UIC password |
 | Operating system | Rocky Linux 10.2 (Red Quartz) |
 | Job scheduler | Slurm |
-| Compute partition | `compute` (default) |
-| Compute nodes | 16: `blueline-compute-[01-16]` |
+| Partitions | `compute` (default, 1 node, 2 days), `multi` (2–12 nodes, 1 day), `full` (13–16 nodes, 12 hours) |
+| Compute nodes | 16: `blueline-compute-[01-16]`, shared by all partitions |
 | CPUs per node, reported by Slurm | 48 logical CPUs (24 physical cores, 2 threads/core) |
-| Memory per node | 128 GB installed; Slurm `RealMemory=125000` MB |
+| Memory per node | 128 GB installed; up to 125,000 MB usable by jobs |
+| Default memory | 2,600 MB per allocated CPU; limits are enforced |
 | User storage | NFS-backed `/home/<netid>` |
 | Software modules | Lmod; `mpich/5.0.2` available |
 | Access requests | Ask Prof. Michael E. Papka or Prof. Zhiling Lan |
 | Help / bug reports | Spear cluster Slack |
-| Network | Currently 1 Gb; higher-speed upgrade planned |
+| Network | 10 Gbps |
 | Backups | None for NFS home storage |
 
-**Current versus planned:** Blueline currently has only the `compute` partition and `/home` user storage. Additional partitions, software, storage paths, and storage quotas may be introduced later. Their details are not yet finalized.
+**Current versus planned:** Blueline has three partitions and `/home` user storage. Additional software, storage paths, and storage quotas may be introduced later; their details are not yet finalized.
 
 ## Access eligibility
 
@@ -40,11 +41,10 @@ Blueline is an EVL project. To request access, ask **Prof. Michael E. Papka** or
 
 1. [Connect to Blueline]({{ "/internal/blueline/01-getting-started/connecting-to-cluster/" | relative_url }})
 2. [Submit your first Slurm job]({{ "/internal/blueline/01-getting-started/first-job/" | relative_url }})
-3. [Understand cluster hardware]({{ "/internal/blueline/02-cluster-resources/hardware-overview/" | relative_url }})
+3. [Choose a partition]({{ "/internal/blueline/02-cluster-resources/partitions/" | relative_url }})
 4. [Learn Slurm]({{ "/internal/blueline/03-job-scheduling/submitting-jobs/" | relative_url }})
 5. [Transfer files]({{ "/internal/blueline/05-data-management/transferring-files/" | relative_url }})
 6. [Get help]({{ "/internal/blueline/08-support/getting-help/" | relative_url }})
-
 
 ## Browse documentation
 
@@ -59,14 +59,14 @@ Blueline is an EVL project. To request access, ask **Prof. Michael E. Papka** or
 
 ## Job submission convention
 
-Users can submit jobs without specifying a Slurm project account:
+Users can submit jobs without specifying a Slurm project account. Single-node jobs go to the default `compute` partition:
 
 ```bash
 sbatch job.sh
 ```
 
-`compute` is the default partition. For clarity, examples may explicitly specify `--partition=compute`.
+Multi-node jobs must name their partition: `--partition=multi` for 2–12 nodes, or `--partition=full` for 13–16 nodes. Every job must also fit its partition's time limit. See [Slurm Partitions]({{ "/internal/blueline/02-cluster-resources/partitions/" | relative_url }}).
 
 ## Documentation status
 
-Some policies and capabilities are **to be confirmed (TBD)**, including validated memory-request behavior, Python environment setup, and future job scheduling limits. The formal support channel identifier is not documented; use the existing Spear cluster Slack. Do not interpret an omitted administrative limit as permission to consume unlimited shared resources.
+Some policies and capabilities are **to be confirmed (TBD)**, including Python environment setup, fair-share rules, per-user job limits, and whether regular users can query job accounting (`sacct`). The formal support channel identifier is not documented; use the existing Spear cluster Slack. Do not interpret an omitted administrative limit as permission to consume unlimited shared resources.

@@ -12,11 +12,15 @@ nav: false
 
 **Do I need `--account` for `sbatch`?**  No, not in the current Blueline setup.
 
-**Which partition should I select?**  `compute`. It is the default, so specifying it is optional.
+**Which partition should I select?**  It depends on node count: `compute` for 1 node (the default, so specifying it is optional), `multi` for 2–12 nodes, `full` for 13–16 nodes. See [Slurm Partitions]({{ "/internal/blueline/02-cluster-resources/partitions/" | relative_url }}).
+
+**What are the time limits?**  2 days in `compute`, 1 day in `multi`, and 12 hours in `full`. Set `--time` within the limit of the partition you use.
+
+**How much memory do I get?**  2,600 MB per allocated CPU by default. Request more with `--mem` or `--mem-per-cpu`, up to 125,000 MB per node. Jobs that exceed their memory allocation are killed (`OUT_OF_MEMORY`).
 
 **Can I run a CPU-heavy command on the login node?**  Use a Slurm job instead. Formal login-node enforcement rules are still TBD.
 
-**How many CPUs can I request?**  Each compute node advertises 48 *logical* CPUs (24 physical cores). Site-specific per-job and per-user limits are TBD.
+**How many CPUs can I request?**  Each compute node advertises 48 *logical* CPUs (24 physical cores). Per-user limits are TBD.
 
 **Can I use GPUs?**  No. Blueline is CPU-only.
 
@@ -30,7 +34,7 @@ nav: false
 
 **Is Blueline fully production-ready?**  No. It is currently in testing, and issues are expected.
 
-**How fast is the cluster network?**  Currently 1 Gb. A higher-speed network upgrade is planned; no timeline has been confirmed.
+**How fast is the cluster network?**  It's a 10 Gbps network.
 
 **How do I request access?**  Contact Prof. Michael E. Papka or Prof. Zhiling Lan.
 

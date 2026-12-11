@@ -18,4 +18,11 @@ Slurm is the scheduler for Blueline's CPU-only compute nodes. Users request reso
 | `srun` | Launch job tasks / request interactive resources |
 | `salloc` | Obtain an interactive allocation |
 
-Current setup: default partition `compute`, and no need to explicitly pass a project account. Administrative time limits are not configured at present. Other scheduling controls are **TBD**.
+Current setup:
+
+- Three partitions: `compute` (default, 1 node, 2 days), `multi` (2–12 nodes, 1 day), and `full` (13–16 nodes, 12 hours). See [Slurm Partitions]({{ "/internal/blueline/02-cluster-resources/partitions/" | relative_url }}).
+- Default memory of 2,600 MB per allocated CPU, enforced.
+- A job that doesn't fit its partition's node or time limits is rejected by `sbatch`.
+- No need to pass a project account (`--account`).
+
+Fair-share rules and per-user job limits are **TBD**.

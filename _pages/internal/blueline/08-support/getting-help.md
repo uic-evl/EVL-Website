@@ -10,8 +10,6 @@ Blueline is a newly configured **EVL project in testing**. Some failures or chan
 
 For **initial access requests**, contact **Prof. Michael E. Papka** or **Prof. Zhiling Lan**. Account provisioning is handled by the project team. Users do not need to manage that process.
 
-A higher-speed network upgrade is planned; the current network is **1 Gb**. Performance concerns may be especially relevant during this phase.
-
 When reporting a problem, include:
 
 - The time the issue occurred and what you were trying to do.
