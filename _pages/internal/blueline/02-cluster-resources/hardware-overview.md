@@ -36,6 +36,12 @@ For the current state of each node (idle, allocated, down), use `sinfo -N` or `s
 
 The cluster uses a **10 Gbps network**. Communication-heavy multi-node jobs are sensitive to network bandwidth, so benchmark how your job scales before requesting many nodes.
 
+Compute nodes have **outbound internet access**, so jobs can download data or packages.
+
+## Local disk
+
+Each compute node has about **233 GiB** of local disk, used as per-job scratch at `/scratch/$SLURM_JOB_ID`. See [Node-Local Scratch Storage]({{ "/internal/blueline/05-data-management/scratch-storage/" | relative_url }}).
+
 ## Inspect available nodes
 
 ```bash

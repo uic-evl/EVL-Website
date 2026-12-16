@@ -26,9 +26,15 @@ nav: false
 
 **Where do my files go?**  Under `/home/<netid>` on NFS.
 
-**Is scratch storage available?**  No separate scratch storage is currently documented.
+**Is scratch storage available?**  Yes. Each job gets node-local `/scratch/$SLURM_JOB_ID` on every allocated node (about 233 GiB of disk per node). It is deleted when the job ends, so copy results back to `/home`. See [Node-Local Scratch Storage]({{ "/internal/blueline/05-data-management/scratch-storage/" | relative_url }}).
 
-**What application modules are available?**  `mpich/5.0.2` is confirmed; use `module avail` for live information.
+**What application modules are available?**  MPICH 5.0.2, OpenBLAS, and CMake. Use `module avail` for the current list and exact versions.
+
+**Can I install my own software?**  Yes, compile it in your home directory. System-wide modules are installed by admins; request them in Spear cluster Slack.
+
+**Can jobs reach the internet?**  Yes. Compute nodes have outbound internet access, so jobs can download data or packages.
+
+**Can I see how much energy my job used?**  Yes: `sacct -j <job_id> --format=JobID,Elapsed,ConsumedEnergy`. See [Monitoring Jobs]({{ "/internal/blueline/03-job-scheduling/monitoring-jobs/" | relative_url }}#energy-use).
 
 **Is my home directory backed up?**  No. NFS home directories are **not backed up**; maintain your own copies elsewhere.
 

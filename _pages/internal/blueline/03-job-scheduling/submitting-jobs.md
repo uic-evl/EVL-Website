@@ -65,6 +65,6 @@ or
 
 Use one or the other, not both. A node has 125,000 MB available to jobs (`--mem=125000M`), so requests above that cannot run. Asking for more memory than you need leaves fewer resources for other users and can make your job wait longer.
 
-To see how much memory a finished job used, try `sacct -j <job_id> --format=JobID,State,MaxRSS,ReqMem`, if accounting is available to your user.
+To see how much memory a finished job used, run `sacct -j <job_id> --format=JobID,State,MaxRSS,ReqMem`.
 
 See [job examples]({{ "/internal/blueline/06-examples/" | relative_url }}).

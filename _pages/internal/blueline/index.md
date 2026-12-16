@@ -10,6 +10,8 @@ Blueline is a CPU-only high-performance computing (HPC) cluster operated as an E
 
 > **Testing-phase notice:** Blueline is newly deployed and still being tested. Errors, interruptions, and changes are expected. Report problems in **Spear cluster Slack**. **The NFS home storage is not backed up**: keep independent copies of important files outside Blueline. Blueline uses a **10 Gbps network**.
 
+**Latest update (Dec 15, 2026):** Node-local scratch storage now available. [See all updates →]({{ "/internal/blueline/updates/" | relative_url }})
+
 ## At a glance
 
 | Item | Current configuration |
@@ -25,13 +27,15 @@ Blueline is a CPU-only high-performance computing (HPC) cluster operated as an E
 | Memory per node | 128 GB installed; up to 125,000 MB usable by jobs |
 | Default memory | 2,600 MB per allocated CPU; limits are enforced |
 | User storage | NFS-backed `/home/<netid>` |
-| Software modules | Lmod; `mpich/5.0.2` available |
+| Software modules | Lmod; MPICH 5.0.2, OpenBLAS, CMake (built with Spack) |
 | Access requests | Ask Prof. Michael E. Papka or Prof. Zhiling Lan |
 | Help / bug reports | Spear cluster Slack |
 | Network | 10 Gbps |
+| Scratch storage | Node-local `/scratch/$SLURM_JOB_ID`, about 233 GiB per node, deleted at job end |
+| Internet from compute nodes | Outbound access available |
 | Backups | None for NFS home storage |
 
-**Current versus planned:** Blueline has three partitions and `/home` user storage. Additional software, storage paths, and storage quotas may be introduced later; their details are not yet finalized.
+**Current versus planned:** Blueline has three partitions, shared `/home` storage, and node-local scratch on each compute node. Additional software and storage quotas may be introduced later; their details are not yet finalized.
 
 ## Access eligibility
 
@@ -56,6 +60,7 @@ Blueline is an EVL project. To request access, ask **Prof. Michael E. Papka** or
 - [Job Examples]({{ "/internal/blueline/06-examples/" | relative_url }}) — Slurm scripts and CPU computing examples
 - [Troubleshooting]({{ "/internal/blueline/07-troubleshooting/" | relative_url }}) — Fix common Blueline access and job problems
 - [Support]({{ "/internal/blueline/08-support/" | relative_url }}) — Get assistance with the Blueline HPC cluster
+- [Updates]({{ "/internal/blueline/updates/" | relative_url }}) — What changed on Blueline, and when
 
 ## Job submission convention
 
@@ -69,4 +74,4 @@ Multi-node jobs must name their partition: `--partition=multi` for 2–12 nodes,
 
 ## Documentation status
 
-Some policies and capabilities are **to be confirmed (TBD)**, including Python environment setup, fair-share rules, per-user job limits, and whether regular users can query job accounting (`sacct`). The formal support channel identifier is not documented; use the existing Spear cluster Slack. Do not interpret an omitted administrative limit as permission to consume unlimited shared resources.
+Some policies and capabilities are **to be confirmed (TBD)**, including Python environment setup, fair-share rules, and per-user job limits. The formal support channel identifier is not documented; use the existing Spear cluster Slack. Do not interpret an omitted administrative limit as permission to consume unlimited shared resources.
