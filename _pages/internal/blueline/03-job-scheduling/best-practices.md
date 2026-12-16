@@ -11,7 +11,7 @@ nav: false
 - Use the smallest partition that fits: `compute` for one node, `multi` for 2–12, and `full` only when you really need 13 or more nodes, since a `full` job occupies most of the cluster.
 - Set `--mem` or `--mem-per-cpu` close to what your program actually uses; the default is 2,600 MB per CPU.
 - Remember each node has **24 physical cores / 48 logical CPUs**; hyperthreads are not equivalent to physical cores.
-- Write outputs to your home directory unless an administrator documents a different approved path.
+- Keep results in `/home`; use `/scratch/$SLURM_JOB_ID` for temporary and I/O-heavy files, and copy results back before the job ends.
 - Avoid excessive simultaneous small-file operations on shared NFS storage.
 - Check job output and cancel jobs that are no longer needed.
 - Keep passwords, access tokens, and other secrets out of scripts and Slack messages.

@@ -32,7 +32,7 @@ Each partition has a node range and a maximum run time: `compute` 1 node and 2 d
 
 ## Job killed for using too much memory
 
-Memory limits are enforced. The default is 2,600 MB per allocated CPU. If your job ends in the `OUT_OF_MEMORY` state, request more with `--mem` or `--mem-per-cpu` and resubmit. If accounting is available to you, check how much it actually used:
+Memory limits are enforced. The default is 2,600 MB per allocated CPU. If your job ends in the `OUT_OF_MEMORY` state, request more with `--mem` or `--mem-per-cpu` and resubmit. To check how much memory it actually used:
 
 ```bash
 sacct -j <job_id> --format=JobID,State,MaxRSS,ReqMem
@@ -49,7 +49,7 @@ module avail
 module spider mpich
 ```
 
-`mpich/5.0.2` is currently the only application module. It is not loaded automatically, so run `module load mpich/5.0.2` in your shell and inside every job script that uses it.
+Available modules include MPICH 5.0.2, OpenBLAS, and CMake; use `module avail` for exact names. Modules are not loaded automatically, so run `module load mpich/5.0.2` in your shell and inside every job script that uses it.
 
 ## Storage is full or slow
 
@@ -58,6 +58,10 @@ df -h "$HOME"
 du -sh ~/project
 ```
 
-No NFS home backups are provided. Storage quotas have not yet been configured. Report persistent NFS issues in Spear cluster Slack.
+For I/O-heavy jobs, work in node-local `/scratch/$SLURM_JOB_ID` instead of `/home` to reduce load on NFS. No NFS home backups are provided. Storage quotas have not yet been configured. Report persistent NFS issues in Spear cluster Slack.
+
+## My scratch files are gone
+
+`/scratch/$SLURM_JOB_ID` and everything in it is deleted when the job ends, including when it is cancelled or hits its time limit. Copy results back to `/home` inside your job script, and leave enough time for the copy. See [Node-Local Scratch Storage]({{ "/internal/blueline/05-data-management/scratch-storage/" | relative_url }}).
 
 See [Getting Help]({{ "/internal/blueline/08-support/getting-help/" | relative_url }}).
