@@ -24,6 +24,6 @@ Leadership over the decades has been provided by:
 - [Jason Leigh](https://www.mindmeister.com/app/map/2671123807?t=8kkUtoEmru), Director (2004–2014)
 - [Maxine D. Brown](https://en.wikipedia.org/wiki/Maxine_D._Brown), Director (2014–2020)
 - [Andrew Johnson](https://www.evl.uic.edu/aej/), Interim Director (2020–2024)
-- [Michael E. Papka](https://en.wikipedia.org/wiki/Michael_E._Papka), Director (2024–present)
+- [Michael E. Papka](https://en.wikipedia.org/wiki/Michael_E._Papka), Director (2024–present), and [Fabio Miranda](https://fmiranda.me/), Deputy Director (2026–present)
 
 ### See also: [Funding](/about/funding/) and [Impact](/impact/)
