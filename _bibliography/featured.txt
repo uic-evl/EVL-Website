@@ -1,0 +1,8 @@
+# Featured Publications on the home page.
+# One citation key from papers.bib per line; enhanceBib.py marks these selected = {true}.
+# Rotate after each conference season (after VIS and SC in November, and in late spring).
+ZhNiFa26   # Loom: Multi-Region Analysis of Spatial Transcriptomics (IEEE VIS 2026 / TVCG), Marai
+CoOmVa26   # A Neural Field-Based Approach for View Computation in 3D Urban Environments (TVCG), Miranda
+AaBoSh26   # FlexiCAVE: A Dynamically Configurable High-Resolution Display Facility (PACM HCI), Boorboor
+ReShRe26   # Marks, Channels, and Dead Ends (BELIV '26 at IEEE VIS 2026), Reda
+DuPaLa26   # BitIR: Cross-Architecture Fault Injection (SC26 technical paper), Lan and Papka

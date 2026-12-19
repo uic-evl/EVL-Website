@@ -1,5 +1,18 @@
 #!/usr/bin/env python3
+import os
+import re
 import sys
+
+# Citation keys listed in featured.txt (next to the input .bib, one per line, # for comments)
+# get selected = {true} and appear in Featured Publications on the home page.
+FEATURED = set()
+
+def load_featured(bib_path):
+    path = os.path.join(os.path.dirname(os.path.abspath(bib_path)), 'featured.txt')
+    if not os.path.exists(path):
+        return set()
+    with open(path, encoding='utf-8') as f:
+        return {l.split('#', 1)[0].strip() for l in f if l.split('#', 1)[0].strip()}
 
 def ensure_trailing_comma(line):
     """Add a comma to the end of the line (before any newline) if it doesn't already have one."""
@@ -10,6 +23,10 @@ def ensure_trailing_comma(line):
         return line.rstrip('\n') + ',\n'
     else:
         return line + ','
+
+def entry_key(entry_lines):
+    m = re.match(r'\s*@\w+\s*\{\s*([^,\s]+)', entry_lines[0]) if entry_lines else None
+    return m.group(1) if m else ''
 
 def process_entry(entry_lines):
     """
@@ -50,7 +67,7 @@ def process_entry(entry_lines):
     #    "\taltmetric    = {true},\n",
         "\tbibtex_show  = {true},\n",
     #    "\tdimensions   = {true},\n",
-        "\tselected     = {false}\n"
+        "\tselected     = {%s}\n" % ("true" if entry_key(entry_lines) in FEATURED else "false")
     ]
     
     # Insert the new fields before the final "}".
@@ -116,7 +133,11 @@ def main():
         sys.exit(1)
     
     output_filename = input_filename.rsplit('.bib', 1)[0] + "-enhanced.bib"
+    FEATURED.update(load_featured(input_filename))
     process_file(input_filename, output_filename)
+    missing = FEATURED - set(re.findall(r'(?m)^\s*@\w+\s*\{\s*([^,\s]+)', open(input_filename, encoding='utf-8').read()))
+    if missing:
+        print("Warning: featured keys not found in the bib: " + ", ".join(sorted(missing)))
     print(f"Enhanced BibTeX file written to {output_filename}")
 
 if __name__ == '__main__':
