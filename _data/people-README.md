@@ -7,7 +7,7 @@ Two columns decide where a person appears on the People page (`_layouts/profiles
 
 Rules:
 
-- A current faculty member, staff member, affiliate, visiting researcher, emeritus or friend who holds an EVL degree is listed in their own section and also in the alumni list, with a link back to that section. Example: a faculty member with `PhD 14` in the alumni column.
+- A current faculty member, staff member, affiliate, visiting researcher, emeritus or friend who holds an EVL degree is listed in their own section and also in the alumni list. Example: a faculty member with `PhD 14` in the alumni column.
 - A current student is not listed under alumni, even with an earlier EVL degree (an MS graduate now in the PhD program stays a `student`). They join the alumni list when they leave.
 - Someone who leaves without an EVL degree (a postdoc, say) gets `status` `alumni` and an empty alumni column.
 - The alumni count on the history page (`_includes/history/metrics.liquid`) follows the same rule.
