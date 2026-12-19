@@ -40,6 +40,14 @@ layout: page
               {% endif %}
             {% endfor %}
 
+            {% comment %} "status" is a person's current role; the "alumni" column holds the EVL degrees they
+               earned. Current faculty, staff and others with an EVL degree are listed under alumni as
+               well. Students are not: they join the alumni list when they leave. {% endcomment %}
+            {% if status == "alumni" %}
+              {% assign also_alumni = site.data.people | where_exp: "p", "p.status != 'alumni' and p.status != 'student' and p.alumni != nil and p.alumni != ''" %}
+              {% assign people_in_status = people_in_status | concat: also_alumni | sort: 'dirLastName' %}
+            {% endif %}
+
             {% if people_in_status.size > 0 %}
               <div class="status-section  people-status-anchor-target" id="{{ status }}">
   <div class="row">
@@ -108,6 +116,9 @@ layout: page
                         {% if profile.dirTitle and status == "student" %}{{ profile.dirTitle | split: "<br>" | first }}<br>
                         {% elsif profile.dirTitle and status != "alumni" %}{{ profile.dirTitle }}<br>{% endif %}
                         {% if profile.department %}{{ profile.department }}<br>{% endif %}
+                        {% if status == "alumni" and profile.status != "alumni" %}
+                          {% for s in status_order %}{% if s == profile.status %}<a href="#{{ s }}">Also under {{ display_names[forloop.index0] }}</a><br>{% endif %}{% endfor %}
+                        {% endif %}
                         <div class="social-icons" style="margin-left: 1px !important;">
                         
                           {% comment %} Alumni are reached at their personal address once school email lapses;
