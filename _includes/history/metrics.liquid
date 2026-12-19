@@ -14,10 +14,11 @@
 {%- assign history_mfa = 0 -%}
 {%- assign history_phd = 0 -%}
 {%- for p in site.data.people -%}
-  {%- if p.status == "alumni" -%}
+  {%- assign p_degrees = p.alumni | default: "" -%}
+  {%- comment -%} Same rule as the People page alumni list: former members, plus current non-students with an EVL degree {%- endcomment -%}
+  {%- if p.status == "alumni" or p.status != "student" and p_degrees != "" -%}
     {%- assign history_alumni = history_alumni | plus: 1 -%}
   {%- endif -%}
-  {%- assign p_degrees = p.alumni | default: "" -%}
   {%- if p_degrees contains "PhD" -%}
     {%- assign history_phd = history_phd | plus: 1 -%}
   {%- endif -%}

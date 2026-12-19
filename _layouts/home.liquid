@@ -290,10 +290,10 @@ layout: default
       {% include news.liquid limit=page.announcements.limit %}
     {% endif %}
 
-    <!-- Recent publications -->
+    <!-- Featured publications: keys in _bibliography/featured.txt -->
     {% if page.selected_papers %}
       <div class="evl-section-heading">
-        <h2><a href="{{ '/publications/' | relative_url }}">Recent Publications</a></h2>
+        <h2><a href="{{ '/publications/' | relative_url }}">Featured Publications</a></h2>
         <a class="evl-view-all" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
       </div>
       {% include selected_papers.liquid %}

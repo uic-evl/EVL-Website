@@ -10,10 +10,12 @@ Do not make changes to this file, if you have additions or corrections to the EV
 - **papers-enhanced.bib** - Enhanced version of papers.bib with additional fields (bibtex_show, selected) added by enhanceBib.py for website display purposes
 - **sage3.bib** - SAGE3-specific bibliography file for SAGE3-related publications
 
+- **featured.txt** - Citation keys of the papers featured on the home page, one per line (`#` starts a comment). Keep it to five; rerun enhanceBib.py after editing it
+
 ### Scripts
 - **enhanceBib.py** - Python script that processes BibTeX files to add website-specific fields:
   - `bibtex_show = {true}` - enables BibTeX display on website
-  - `selected = {false}` - marks papers as selected/featured
+  - `selected = {true}` for the keys listed in `featured.txt`, `{false}` for everything else; the home page shows the selected papers under Featured Publications
   - Usage: `python enhanceBib.py <bibtex_file>`
   - Outputs: `<filename>-enhanced.bib`
 
