@@ -113,7 +113,15 @@ layout: page
                         </div>
                         {% comment %} Alumni show name (degrees) and department only; students show only their current
                            (first) title line. Earlier titles stay in the CSV as a record {% endcomment %}
-                        {% if profile.dirTitle and status == "student" %}{{ profile.dirTitle | split: "<br>" | first }}<br>
+                        {% comment %} PhD students show their advisors' last names from the CSV "advisor" field
+                           (lowercase last names, primary first, separated by ";"), in parentheses after the title. {% endcomment %}
+                        {% assign current_title = profile.dirTitle | split: "<br>" | first %}
+                        {% assign adv_text = "" %}
+                        {% if status == "student" and profile.advisor and profile.advisor != "" and current_title contains "PhD" %}
+                          {% assign adv_names = profile.advisor | split: ";" %}
+                          {% capture adv_text %}{% for a in adv_names %}{{ a | strip | capitalize }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endcapture %}
+                        {% endif %}
+                        {% if profile.dirTitle and status == "student" %}{{ current_title }}{% if adv_text != "" %} ({{ adv_text }}){% endif %}<br>
                         {% elsif profile.dirTitle and status != "alumni" %}{{ profile.dirTitle }}<br>{% endif %}
                         {% if profile.department %}{{ profile.department }}<br>{% endif %}
                         <div class="social-icons" style="margin-left: 1px !important;">
