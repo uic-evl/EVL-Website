@@ -7,6 +7,26 @@ nav: true
 nav_order: 6
 ---
 
+## Spring'27
+
+- **CS 377** *Ethical Issues in Computing* – Andruid Kerne  
+- **CS 412** *Introduction to Machine Learning* – Wei Tang  
+- **CS 415** *Computer Vision I* – Wei Tang  
+- **CS 422** *User Interface Design and Programming* – Debaleena Chattopadhyay  
+- **CS 423** *Natural User Interactions* – Nikita Soni  
+- **CS 426** *Video Game Design and Development* – G. Elisabeta Marai  
+- **CS 427** *Creative Coding* – Saeed Boorboor  
+- **CS 427** *Creative Coding* – Victor Mateevitsi  
+- **CS 428** *Virtual, Augmented and Mixed Reality* – Fabio Miranda  
+- **CS 455** *Introduction to High Performance Computing* – Michael Papka  
+- **CS 494** *Introduction to GPU Programming* – Siddharth Kumar  
+- **CS 524** *Big Data Visualization and Analytics* – Fabio Miranda  
+- **CS 535** *User Experience Research Methods* – Debaleena Chattopadhyay  
+- **CS 566** *Parallel Processing* – Zhiling Lan  
+- **CS 594** *Human-AI Interaction* – Khairi Reda  
+- **DES 421** *Professional Practice Project II* – Daria Tsoupikova  
+- **DES 427** *Creative Coding* – Daria Tsoupikova  
+
 ## Fall'26
 
 - **CS 415** *Computer Vision I* – Wei Tang  
