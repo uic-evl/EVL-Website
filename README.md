@@ -1,7 +1,7 @@
 
 # EVL-Website
 
-This repository contains the source code for the official website of the Electronic Visualization Laboratory (EVL) at the University of Illinois at Chicago (UIC). Built on the [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme, the site highlights EVL's interdisciplinary work in virtual reality, visualization, advanced computing, and interactive design.
+This repository contains the source code for the official website of the Electronic Visualization Laboratory (EVL) at the University of Illinois Chicago (UIC). Built on the [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme, the site highlights EVL's interdisciplinary work in virtual reality, visualization, advanced computing, and interactive design.
 
 ## Features
 
@@ -17,7 +17,7 @@ This repository contains the source code for the official website of the Electro
 
 To build and serve the site locally, ensure you have:
 
-- [Ruby](https://www.ruby-lang.org/en/) (v2.5 or higher)
+- [Ruby](https://www.ruby-lang.org/en/) (3.2 or newer; Bundler 4 requires it)
 - [Bundler](https://bundler.io/)
 - [Jekyll](https://jekyllrb.com/)
 
@@ -42,6 +42,7 @@ To make updates to the website, follow this Git branching strategy:
 
 ```bash
 git checkout deployment
+git pull origin deployment
 git switch -c a-new-update  # name the branch as you like
 
 # edit the files or add new files
@@ -58,7 +59,7 @@ Then go to GitHub to create a pull request:
 - GitHub may prompt you to create a pull request; if not, navigate to the branch and click “New pull request.”
 - Select `deployment` as the base branch.
 - Check for conflicts.
-- Add Mike, Luc, or Lance as a reviewer.
+- Add Mike or Luc as a reviewer.
 - Wait for approval and merge.
 
 ## Testing Locally
@@ -73,26 +74,19 @@ Then open [http://localhost:4000](http://localhost:4000) in your browser.
 
 ## Deployment
 
-To deploy to the EVL server (`www-new`):
+Merging into `deployment` deploys the site. The "Deploy via Tailscale" workflow (`.github/workflows/deploy_tailscale.yml`) runs on every push to `deployment`: it joins the EVL tailnet, connects to the web server `www` over SSH and runs the `DEPLOY` script there.
 
-```bash
-ssh www-new
-cd EVL-Website
-git checkout deployment
-git pull origin deployment
-./Build
-./Deploy
-```
+To redeploy without a new commit, open the workflow under the repository's Actions tab and choose "Run workflow".
 
-> Make sure you have the appropriate permissions and configurations on the target machine.
+The workflow reads the secrets `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_SECRET` and `WWW_SSH_KEY`.
 
 ## Content Structure
 
 - `_pages/` – Static site pages
-- `_posts/` – News and blog updates
+- `_news/` – News posts, one folder per year
 - `_projects/` – Research and design projects
-- `_data/` – Site-wide data including navigation and people
-- `_publications/` – Academic publications (BibTeX-supported)
+- `_data/` – Site-wide data including people (`_data/people.csv`, rules in `_data/people-README.md`), grants and courses
+- `_bibliography/` – Publications (`papers.bib`; see `_bibliography/README-bib.md`)
 
 Refer to [al-folio documentation](https://github.com/alshedivat/al-folio) for advanced customization.
 
